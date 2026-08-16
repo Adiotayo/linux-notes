@@ -1,28 +1,41 @@
-## Linux Notes
+# Linux Notes
 
-###  A structured collection of Linux commands, administration concepts, practical exercises, and troubleshooting techniques used throughout my DevOps learning journey.
+A structured Linux reference covering core administration, command-line usage, troubleshooting, and practical DevOps tasks.
 
-## Repository Structure
+## Overview
 
-- 📁 docs
-- 📁 commands
-- 📁 exercises
-- 📁 cheatsheets
-- 📁 images
+This repository documents Linux concepts and commands used in DevOps, cloud engineering, infrastructure administration, and automation.
+
+The goal is to build a strong Linux foundation for working with servers, containers, cloud platforms, and CI/CD systems.
 
 ## Topics Covered
 
-- Linux File System
-- File Permissions
-- Users and Groups
-- Processes
-- Networking
-- Package Management
-- Shell Navigation
-- Text Editors
-- File Compression
-- Monitoring & Troubleshooting
+- File system navigation
+- File and directory management
+- File permissions
+- Users and groups
+- Process management
+- Package management
+- Networking commands
+- SSH
+- File compression
+- Monitoring and troubleshooting
+- Shell usage
+- Basic system administration
 
-## Learning Goal
+## Repository Structure
 
-Build a strong Linux foundation for DevOps, Cloud Engineering, and Infrastructure Automation.
+```text
+linux-notes/
+├── README.md
+├── commands/
+│   ├── navigation.md
+│   ├── file-permissions.md
+│   ├── users-groups.md
+│   ├── processes.md
+│   ├── networking.md
+│   └── package-management.md
+├── exercises/
+├── cheatsheets/
+├── docs/
+└── images/
